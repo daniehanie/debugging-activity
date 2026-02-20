@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Debugging Activity</title>
+
+    <!-- FIX 1: style.css → styles.css (wrong filename) -->
     <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -11,8 +13,12 @@
         <h1>Debugging Activity</h1>
     </header>
     <nav>
+
+        <!-- FIX 2: remove inline style (should be handled in CSS) -->
         <ul>
             <li><a href="#">Home</a></li>
+
+            <!-- FIX 3: missing </a> -->
             <li><a href="#">About</a></li>
             <li><a href="#">Services</a></li>
             <li><a href="#">Contact</a></li>
@@ -20,6 +26,8 @@
     </nav>
     <main>
         <section>
+
+            <!-- FIX 4: missing </h2> -->
             <h2>About Us</h2>
             <p>Welcome to our website. We provide top-notch services in various fields.</p>
         </section>
@@ -40,6 +48,8 @@
                 <input type="email" id="email" name="email">
                 <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here"></textarea>
                 <button type="submit">Send</button>
+
+               <!-- FIX 5: missing </form> --> 
             </form>
         </section>
     </main>
